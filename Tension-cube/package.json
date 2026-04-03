@@ -1,0 +1,11 @@
+{
+  "name": "resonance-dock",
+  "private": true,
+  "version": "1.0.0",
+  "description": "A short-form arcade toy built with p5.js for static deployment.",
+  "scripts": {
+    "build": "node ./scripts/build.mjs",
+    "package:netlify": "node ./scripts/build.mjs /tmp/resonance-dock-netlify",
+    "serve": "python3 -m http.server 8080 -d dist"
+  }
+}
